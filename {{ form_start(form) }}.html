@@ -1,0 +1,15 @@
+{{ form_start(form) }}
+
+        <div class="row">
+            <div class="col-3 ">
+                {{ form_label(form.name) }}
+                {{ form_widget(form.name) }}
+                {{ form_errors(form.name) }}
+            </div>  
+            <div class="col-3 ">
+                {{ form_label(form.time) }}
+                {{ form_widget(form.time) }}
+                {{ form_errors(form.time) }}
+            </div>
+        </div> 
+{{ form_end(form) }}
